@@ -1,7 +1,6 @@
 <img src="https://github.com/avellar1975/LPI/blob/master/img/pinguim-04.png">
-O LPIC-1 é a primeira certificação no programa de certificação profissional Linux multi-nível do LPI. O LPIC-1 validará a capacidade do candidato de realizar tarefas de manutenção na linha de comando, instalar e configurar um computador executando o Linux e configurar a rede básica.
-
-O LPIC-1 foi projetado para refletir as pesquisas atuais e validar a proficiência de um candidato na administração do sistema do mundo real. Os objetivos estão vinculados a habilidades de trabalho no mundo real, que determinamos através da pesquisa de análise de tarefas durante o desenvolvimento do exame.
+<p>O LPIC-1 é a primeira certificação no programa de certificação profissional Linux multi-nível do LPI. O LPIC-1 validará a capacidade do candidato de realizar tarefas de manutenção na linha de comando, instalar e configurar um computador executando o Linux e configurar a rede básica.</p>
+<p>O LPIC-1 foi projetado para refletir as pesquisas atuais e validar a proficiência de um candidato na administração do sistema do mundo real. Os objetivos estão vinculados a habilidades de trabalho no mundo real, que determinamos através da pesquisa de análise de tarefas durante o desenvolvimento do exame.</p>
 
 # Para obter a certificação LPIC-1, o candidato deve ser capaz de:
 * entender a arquitetura do sistema Linux;
@@ -24,9 +23,3 @@ O LPIC-1 foi projetado para refletir as pesquisas atuais e validar a proficiênc
 * Tópico 109 - Fundamentos e Serviços de Rede;
 * Tópico 110 - Segurança e Criptografia.
    
-# Para se tornar certificado LPIC-2, o candidato deve ser capaz de:
-
-* executar administração avançada do sistema, incluindo tarefas comuns relacionadas ao kernel do Linux, inicialização e manutenção do sistema;
-* executar gerenciamento avançado de armazenamento em bloco e sistemas de arquivos, bem como redes avançadas e autenticação e segurança do sistema, incluindo firewall e VPN;
-* instalar e configurar serviços de rede fundamentais, incluindo DHCP, DNS, SSH, servidores Web, servidores de arquivos usando FTP, NFS e Samba, entrega de e-mail; e
-* supervisionar os assistentes e assessorar a gestão em automação e compras.
