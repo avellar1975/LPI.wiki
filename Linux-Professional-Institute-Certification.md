@@ -6,6 +6,7 @@
 * handle files and access permissions as well as system security; and
 * perform easy maintenance tasks: help users, add users to a larger system, backup and restore, shutdown and reboot.
 
+
 # To become LPIC-2 certified the candidate must be able to:
 
 * perform advanced system administration, including common tasks regarding the Linux kernel, system startup and maintenance;
