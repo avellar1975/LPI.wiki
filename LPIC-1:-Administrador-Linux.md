@@ -1,20 +1,20 @@
 <img src="https://github.com/avellar1975/LPI/blob/master/img/pinguim-02.png">
 
-# Topic 101: System Architecture
-## 101.1 Determine and configure hardware settings
-**Weight: 2**
+# Tópico 101: Arquitetura do Sistema
+## 101.1 Determinar e definir as configurações de hardware
+**Peso: 2**
 
-**Description:** Candidates should be able to determine and configure fundamental system hardware
+**Descrição:** O candidato deverá ser capaz de determinar e configurar hardware fundamentais do sistema.
 
-Key Knowledge Areas:
-* Enable and disable integrated peripherals.
-* Differentiate between the various types of mass storage devices.
-* Determine hardware resources for devices.
-* Tools and utilities to list various hardware information (e.g. lsusb, lspci, etc.).
-* Tools and utilities to manipulate USB devices.
-* Conceptual understanding of sysfs, udev and dbus.
+Áreas de conhecimento:
+* Ativar e desativar periféricos integrados.
+* Diferenciar os vários tipos de dispositivos de armazenamento.
+* Determinar os recursos de hardware para dispositivos.
+* Ferramentas e utilitários para listar várias informações de hardware (e.g. lsusb, lspci, etc.).
+* Ferramentas e utilitários para manipular dispositivos USB.
+* Compreensão conceitual de sysfs, udev and dbus.
 
-The following is a partial list of the used files, terms and utilities:
+A seguir, é apresentada uma lista parcial dos arquivos, termos e utilitários usados:
 * /sys/
 * /proc/
 * /dev/
