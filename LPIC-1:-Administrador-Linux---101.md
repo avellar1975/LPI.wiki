@@ -22,3 +22,6 @@ A seguir, é apresentada uma lista parcial dos arquivos, termos e utilitários u
 * lsmod
 * lspci
 * lsusb
+
+### /sys/
+<img src="https://github.com/avellar1975/LPI/blob/master/img/101-1-sys.png">
