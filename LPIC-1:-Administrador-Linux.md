@@ -10,7 +10,7 @@
 * realizar tarefas fáceis de manutenção: ajudar usuários, adicionar usuários, fazer backup e restauração, desligar e reiniciar.
 
 ## Prova 101:
-* Tópico 101 - Arquitetura de Sistema;
+* [Tópico 101](https://github.com/avellar1975/LPI/wiki/T%C3%B3pico-101:-Arquitetura-do-Sistema) - Arquitetura de Sistema;
 * Tópico 102 - Instalação do Linux e Administração de Pacotes; 
 * Tópico 103 - Comandos GNU e UNIX;
 * Tópico 104 - Dispositivos e Sistemas de Arquivos.
