@@ -1,4 +1,4 @@
-![](https://s3.amazonaws.com/media.wikiaves.com.br/images/742/247665_dc5b0cab3a808051312030f0d24b172b.jpg)
+![](https://cdn22.img.ria.ru/images/148020/29/1480202979_0:233:4415:2716_600x0_80_0_0_fc81ea232521724c4476586c05b36f86.jpg)
 
 # Exame LPIC-2 Tópicos 201
 * Planejamento de Capacidade
