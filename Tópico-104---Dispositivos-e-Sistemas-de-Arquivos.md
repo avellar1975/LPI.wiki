@@ -1,1 +1,1 @@
-<img src="https://github.com/avellar1975/LPI/blob/master/img/pinguim-05.png">
+<img src="https://github.com/avellar1975/LPI/blob/master/img/pinguim-06.png">
