@@ -1,5 +1,5 @@
 ![](https://cdn22.img.ria.ru/images/148020/29/1480202979_0:233:4415:2716_600x0_80_0_0_fc81ea232521724c4476586c05b36f86.jpg)
-
+<img src="img/pinguim_01.jpg">
 # Exame LPIC-2 Tópicos 201
 * Planejamento de Capacidade
 * Linux Kernel
