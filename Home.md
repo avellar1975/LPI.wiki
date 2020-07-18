@@ -4,4 +4,5 @@
 
 Repositório dos estudos realizados para os Exames LPI.
 
-[Link para o material oficial da LPI](https://learning.lpi.org/en/learning-materials/101-500/)
+* [Link para o material oficial da LPI](https://learning.lpi.org/en/learning-materials/101-500/)
+* [Guia Foca](https://guiafoca.org/)
