@@ -1,4 +1,4 @@
-![Pinguim Rei](https://gizmodo.uol.com.br/wp-content/blogs.dir/8/files/2020/05/pinguim-rei-Liam-Quinn-Wikimedia-Commons-800x450.jpg)
+<img src="https://github.com/avellar1975/LPI/blob/master/img/pinguim-02.png">
 
 # Topic 101: System Architecture
 ## 101.1 Determine and configure hardware settings
