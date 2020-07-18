@@ -24,4 +24,5 @@ A seguir, é apresentada uma lista parcial dos arquivos, termos e utilitários u
 * lsusb
 
 ### /sys/
+<p>Sistema de arquivos do kernel. Este diretório não existe em seu disco rígido, ele é colocado lá pelo kernel e usado por diversos programas que fazem sua leitura, verificam configurações do sistema ou modificar o funcionamento de dispositivos do sistema através da alteração em seus arquivos.</p>
 <img src="https://github.com/avellar1975/LPI/blob/master/img/101-1-sys.png">
