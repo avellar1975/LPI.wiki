@@ -155,6 +155,24 @@ DMA    Barram.    Uso
 
 <p>Depois que os dispositivos são identificados corretamente, cabe ao sistema operacional associar os componentes de software correspondentes exigidos por eles. Quando um recurso de hardware não está funcionando como esperado, é importante identificar onde exatamente o problema está acontecendo. Quando o hardware não é detectado pelo sistema operacional, uma placa por exemplo, é mais provável que a placa - ou a porta à qual está conectada - esteja com defeito. Quando a parte do hardware é detectada corretamente, mas ainda não funciona corretamente, pode haver um problema no lado do sistema operacional. Portanto, uma das primeiras etapas ao lidar com problemas relacionados a hardware é verificar se o sistema operacional está detectando corretamente o dispositivo. Existem duas maneiras básicas de identificar recursos de hardware em um sistema Linux: usar comandos especializados ou ler arquivos específicos em sistemas de arquivos especiais.</p>
 
+### Comandos para inspeção
+<p>Os dois comandos essenciais para identificar dispositivos conectados em um sistema Linux são:</p>
+
+<b>lspci</b>
+<p>Mostra todos os dispositivos atualmente conectados ao barramento PCI (<i>Peripheral Component Interconnect</i>). Os dispositivos PCI podem ser um componente conectado à placa-mãe, como um controlador de disco ou uma placa de expansão instalada em um slot PCI, como uma placa de vídeo externa.</p>
+<img src="https://github.com/avellar1975/LPI/blob/master/img/101-lspci.png">
+<b>lsusb</b>
+<p>Lista dispositivos USB (Universal Serial Bus) atualmente conectados à máquina. Embora existam dispositivos USB para quase qualquer finalidade imaginável, a interface USB é amplamente usada para conectar dispositivos de entrada - teclados, dispositivos apontadores - e mídias de armazenamento removíveis.</p>
+<img src="https://github.com/avellar1975/LPI/blob/master/img/101-lsusb.png">
+
+<p>A saída dos comandos <kbd>lspci</kbd> e <kbd>lsusb</kbd> consiste em uma lista de todos os dispositivos PCI e USB identificados pelo sistema operacional. No entanto, o dispositivo pode não estar totalmente operacional ainda, porque cada parte do hardware requer um componente de software para controlar o dispositivo correspondente. Esse componente de software é chamado de módulo do kernel e pode fazer parte do kernel oficial do Linux ou ser adicionado separadamente de outras fontes.</p>
+
+<p>Os módulos do kernel Linux relacionados a dispositivos de hardware também são chamados de drivers, como em outros sistemas operacionais. Os drivers para Linux, no entanto, nem sempre são fornecidos pelo fabricante do dispositivo. Enquanto alguns fabricantes fornecem seus próprios drivers binários para serem instalados separadamente, muitos drivers são criados por desenvolvedores independentes. Historicamente, partes que funcionam no Windows, por exemplo, podem não ter um módulo de kernel equivalente para Linux. Atualmente, os sistemas operacionais baseados em Linux têm um forte suporte de hardware e a maioria dos dispositivos funciona sem esforço.</p>
+
+<p>Os comandos diretamente relacionados ao hardware geralmente exigem privilégios de root para serem executados ou mostrarão apenas informações limitadas quando executados por um usuário normal; portanto, pode ser necessário fazer login como root ou executar o comando com <kbd>sudo</kbd>.</p> 
+
+<p>A saída desses comandos pode ter dezenas de linhas, portanto, os exemplos anteriores e seguintes contêm apenas as seções de interesse. Os números hexadecimais no início de cada linha são o endereço exclusivo do dispositivo PCI correspondente. O comando lspci mostra mais detalhes sobre um dispositivo específico se seu endereço for fornecido com a opção <kbd>-s</kbd>, acompanhada pela opção <kbd>-v</kbd>: </p>
+
 A seguir, é apresentada uma lista parcial dos arquivos, termos e utilitários usados:
 * /sys/
 * /proc/
