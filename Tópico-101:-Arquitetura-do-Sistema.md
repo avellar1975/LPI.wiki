@@ -173,6 +173,8 @@ DMA    Barram.    Uso
 
 <p>A saída desses comandos pode ter dezenas de linhas, portanto, os exemplos anteriores e seguintes contêm apenas as seções de interesse. Os números hexadecimais no início de cada linha são o endereço exclusivo do dispositivo PCI correspondente. O comando lspci mostra mais detalhes sobre um dispositivo específico se seu endereço for fornecido com a opção <kbd>-s</kbd>, acompanhada pela opção <kbd>-v</kbd>: </p>
 
+<img src="https://github.com/avellar1975/LPI/blob/master/img/101-lspci-v.png">
+
 A seguir, é apresentada uma lista parcial dos arquivos, termos e utilitários usados:
 * /sys/
 * /proc/
