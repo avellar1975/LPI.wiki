@@ -190,3 +190,10 @@ A seguir, é apresentada uma lista parcial dos arquivos, termos e utilitários u
 
 ### Sysctl vs Sysfs
 <p>O sysfs fornece funcionalidade similar ao mecanismo do sysctl encontrado em sistemas operacionais BSD, com a diferença que o sysfs é implementado como um sistema de arquivos virtual em vez de ser um mecanismo de núcleo de propósito embutido, e assim, no Linux, os parâmetros de configuração do sysctl são disponibilizados em <kbd>/proc/sys/</kbd> como parte do procfs, não do sysfs que é montado em <kbd>/sys/</kbd>.
+
+### Filesystem e Device File
+### Ferramentas e Utilitários
+
+## 101.2 Boot do Sistema
+### System V
+### Systemd e Upstart
