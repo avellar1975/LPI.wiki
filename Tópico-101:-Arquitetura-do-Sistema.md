@@ -184,6 +184,9 @@ A seguir, é apresentada uma lista parcial dos arquivos, termos e utilitários u
 * lspci
 * lsusb
 
-### /sys/
+### Sysfs é montado sob o ponto de montagem /sys
 <p>Sistema de arquivos do kernel. Este diretório não existe em seu disco rígido, ele é colocado lá pelo kernel e usado por diversos programas que fazem sua leitura, verificam configurações do sistema ou modificar o funcionamento de dispositivos do sistema através da alteração em seus arquivos.</p>
 <img src="https://github.com/avellar1975/LPI/blob/master/img/101-1-sys.png">
+
+### Sysctl vs Sysfs
+<p>O sysfs fornece funcionalidade similar ao mecanismo do sysctl encontrado em sistemas operacionais BSD, com a diferença que o sysfs é implementado como um sistema de arquivos virtual em vez de ser um mecanismo de núcleo de propósito embutido, e assim, no Linux, os parâmetros de configuração do sysctl são disponibilizados em <kbd>/proc/sys/</kbd> como parte do procfs, não do sysfs que é montado em <kbd>/sys/</kbd>.
