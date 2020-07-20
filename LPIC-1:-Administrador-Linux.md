@@ -12,8 +12,8 @@
 ## Prova 101:
 * [Tópico 101](https://github.com/avellar1975/LPI/wiki/T%C3%B3pico-101:-Arquitetura-do-Sistema) - Arquitetura de Sistema;
 * [Tópico 102](https://github.com/avellar1975/LPI/wiki/T%C3%B3pico-102:-Instala%C3%A7%C3%A3o-do-Linux-e-Administra%C3%A7%C3%A3o-de-Pacotes) - Instalação do Linux e Administração de Pacotes; 
-* Tópico 103 - Comandos GNU e UNIX;
-* Tópico 104 - Dispositivos e Sistemas de Arquivos.
+* [Tópico 103](https://github.com/avellar1975/LPI/wiki/T%C3%B3pico-103:-Comandos-GNU-e-UNIX) - Comandos GNU e UNIX;
+* [Tópico 104](https://github.com/avellar1975/LPI/wiki/T%C3%B3pico-104:-Dispositivos-e-Sistemas-de-Arquivos) - Dispositivos e Sistemas de Arquivos.
 
 ## Prova 102:
 * Tópico 105 - Shell, Shell Scripts e Gerenciamento de Dados; 
