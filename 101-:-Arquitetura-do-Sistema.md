@@ -1,4 +1,4 @@
-# 101.1 Determine and configure hardware settings
+# 101.1 Determinar e configurar o hardware
 Peso: 2
 
 ## Key knowledge areas
