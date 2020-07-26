@@ -1,3 +1,5 @@
+<img src="https://github.com/avellar1975/LPI/blob/master/img/pinguim-07.png">
+
 # [101.1 Determinar e definir as configurações de hardware](https://github.com/avellar1975/LPI/wiki/101.1-Determinar-e-definir-as-configura%C3%A7%C3%B5es-de-hardware)
 Peso: 2
 
