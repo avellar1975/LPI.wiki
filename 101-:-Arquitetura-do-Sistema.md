@@ -3,15 +3,15 @@
 # [101.1 Determinar e definir as configurações de hardware](https://github.com/avellar1975/LPI/wiki/101.1-Determinar-e-definir-as-configura%C3%A7%C3%B5es-de-hardware)
 Peso: 2
 
-## Key knowledge areas
-* Enable and disable integrated peripherals.
-* Differentiate between the various types of mass storage devices.
-* Determine hardware resources for devices.
-* Tools and utilities to list various hardware information (e.g. lsusb, lspci, etc.).
-* Tools and utilities to manipulate USB devices.
-* Conceptual understanding of sysfs, udev and dbus.
+## Principais áreas de conhecimento
+* Ativar e desativar periféricos integrados.
+* Diferenciar entre os vários tipos de dispositivos de armazenamento.
+* Determinar recursos de hardware para dispositivos.
+* Ferramentas e utilitários para listar várias informações de hardware (por exemplo, lsusb, lspci, etc.).
+* Ferramentas e utilitários para manipular dispositivos USB.
+* Compreensão conceitual de sysfs, udev e dbus.
 
-## Partial list of the used files, terms and utilities
+## Lista parcial dos arquivos, termos e utilitários usados
 ``/sys/``
 ``/proc/``
 ``/dev/``
@@ -20,17 +20,17 @@ Peso: 2
 ``lspci``
 ``lsusb``
 
-# 101.2 Boot the system
+# 101.2 Inicialização o Sistema
 Peso: 3
 
-## Key knowledge areas
-Provide common commands to the boot loader and options to the kernel at boot time.
-Demonstrate knowledge of the boot sequence from BIOS/UEFI to boot completion.
-Understanding of SysVinit and systemd.
-Awareness of Upstart.
-Check boot events in the log files.
+## Principais áreas de conhecimento
+* Forneçer comandos comuns para o carregador de inicialização e opções para o kernel no momento da inicialização.
+* Demonstrar conhecimento da sequência de inicialização do BIOS / UEFI para concluir a inicialização.
+* Entendimento de SysVinit e systemd
+* Conhecimento de Upstart
+* Verifique os eventos de inicialização nos arquivos de log.
 
-## Partial list of the used files, terms and utilities
+## Lista parcial dos arquivos, termos e utilitários usados
 `dmesg`
 `journalctl`
 `BIOS`
@@ -42,18 +42,18 @@ Check boot events in the log files.
 `SysVinit`
 `systemd`
 
-# 101.3 Change runlevels / boot targets and shutdown or reboot system
+# 101.3 Alterar níveis de execução / metas de inicialização e desligamento ou reinicialização do sistema
 Peso: 3
 
-## Key knowledge areas
-* Set the default runlevel or boot target.
-* Change between runlevels / boot targets including single user mode.
-* Shutdown and reboot from the command line.
-* Alert users before switching runlevels / boot targets or other major system events.
-* Properly terminate processes.
-* Awareness of acpid.
+## Principais áreas de conhecimento
+* Definir o nível de execução padrão ou o destino de inicialização
+* Alterar entre níveis de execução / destinos de inicialização, incluindo o modo de usuário único
+* Desligar e reiniciar a partir da linha de comando
+* Notificar os usuários antes de alternar os níveis de execução / destinos de inicialização ou outros eventos importantes do sistema
+* Encerrar adequadamente os processos
+* Conhecimento de acpid.
 
-## Partial list of the used files, terms and utilities
+## Lista parcial dos arquivos, termos e utilitários usados
 ```/etc/inittab```
 ```shutdown```
 ```init```
