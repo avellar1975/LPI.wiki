@@ -20,7 +20,7 @@ Peso: 2
 ``lspci``
 ``lsusb``
 
-# 101.2 Inicialização o Sistema
+# 101.2 Inicialização do Sistema
 Peso: 3
 
 ## Principais áreas de conhecimento
